@@ -84,7 +84,7 @@ the application is making.
 
 `createRegistration` Create a registration using the `partner_id`, `product_id` you have in your .env file.
 
-`cancelRegistration` Get a registration. Pass in the registration_id to get as the first argument e.g. `npm run getRegistration {registration_id}`
+`getRegistration` Get a registration. Pass in the registration_id to get as the first argument e.g. `npm run getRegistration {registration_id}`
 
 `listRegistrations` List all registrations associated with the `partner_id`
 
